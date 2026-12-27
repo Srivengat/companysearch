@@ -32,3 +32,22 @@
   color: var(--color-text-muted);
   max-width: 68ch;
 }
+
+@media (max-width: 640px) {
+  .main {
+    padding: var(--space-5) 0 var(--space-8);
+  }
+
+  .container {
+    padding: 0 var(--space-4);
+    gap: var(--space-4);
+  }
+
+  .title {
+    font-size: 1.25rem;
+  }
+
+  .subtitle {
+    font-size: var(--text-sm);
+  }
+}

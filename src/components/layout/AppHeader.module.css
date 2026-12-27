@@ -79,3 +79,25 @@
   border-radius: var(--radius-full);
   background-color: var(--status-active-dot);
 }
+
+@media (max-width: 640px) {
+  .inner {
+    padding: 0 var(--space-4);
+    gap: var(--space-2);
+  }
+
+  .brand {
+    gap: var(--space-2);
+  }
+
+  .meta {
+    padding: 3px var(--space-2);
+  }
+}
+
+@media (max-width: 480px) {
+  .divider,
+  .product {
+    display: none;
+  }
+}

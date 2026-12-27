@@ -143,3 +143,29 @@
   font-family: var(--font-mono);
   font-weight: var(--weight-medium);
 }
+
+@media (hover: none) {
+  .shortcut {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .searchBox {
+    height: 48px;
+    padding: 0 var(--space-2) 0 var(--space-3);
+    gap: var(--space-2);
+  }
+
+  .input::placeholder {
+    font-size: var(--text-sm);
+  }
+
+  .intentBadge {
+    display: none;
+  }
+
+  .sampleChip {
+    padding: 6px var(--space-3);
+  }
+}

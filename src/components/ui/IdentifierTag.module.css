@@ -46,3 +46,22 @@
 .copied {
   color: var(--status-active-text);
 }
+
+@media (pointer: coarse) {
+  .copyBtn {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .tag {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .code {
+    flex: 1;
+    min-width: 0;
+  }
+}

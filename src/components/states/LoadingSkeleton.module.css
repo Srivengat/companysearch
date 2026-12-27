@@ -1,0 +1,109 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--color-surface-subtle);
+}
+
+.bar {
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    90deg,
+    #f1f5f9 0%,
+    #e2e8f0 50%,
+    #f1f5f9 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+.titleBar {
+  height: 20px;
+  width: min(320px, 65%);
+}
+
+.badgeBar {
+  height: 22px;
+  width: 84px;
+  border-radius: var(--radius-full);
+}
+
+.cinBar {
+  height: 24px;
+  width: 210px;
+}
+
+.metaBar {
+  height: 16px;
+  width: 110px;
+}
+
+.metaBarShort {
+  height: 16px;
+  width: 88px;
+}
+
+.capitalBar {
+  height: 16px;
+  width: 130px;
+  margin-left: auto;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: var(--space-4);
+  }
+
+  .topRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+
+  .titleBar {
+    width: 85%;
+  }
+
+  .cinBar {
+    width: 100%;
+  }
+
+  .capitalBar {
+    margin-left: 0;
+    width: 100%;
+  }
+}

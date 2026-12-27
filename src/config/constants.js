@@ -26,6 +26,15 @@ export const STATUS_ORDER = [
   'Strike Off',
 ];
 
+export const SORT_OPTIONS = [
+  { value: 'relevance', label: 'Relevance' },
+  { value: 'name_asc', label: 'Name (A–Z)' },
+  { value: 'name_desc', label: 'Name (Z–A)' },
+  { value: 'newest', label: 'Newest incorporated' },
+  { value: 'oldest', label: 'Oldest incorporated' },
+  { value: 'capital_desc', label: 'Highest capital' },
+];
+
 export const SEARCH_CONFIG = {
   minFuzzyLength: 3,
   fuseOptions: {
